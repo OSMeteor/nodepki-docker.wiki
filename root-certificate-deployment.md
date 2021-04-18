@@ -1,1 +1,1 @@
-https://github.com/ThomasLeister/root-certificate-deployment
+https://github.com/OSMeteor/root-certificate-deployment
